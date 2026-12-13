@@ -37,6 +37,42 @@ backend engineering, databases and full-stack development.
 | EstateFlow CRM | Real estate CRM application | Coming soon |
 | Portfolio Website | Professional developer website | Coming soon |
 
+## Engineering Development Roadmap
+
+### Phase 1 — C# Foundations
+- C# syntax
+- Object-oriented programming
+- Collections and LINQ
+- Exception handling
+- Asynchronous programming
+
+### Phase 2 — Database and Backend
+- PostgreSQL
+- Entity Framework Core
+- ASP.NET Core Web API
+- Authentication
+- CRUD operations
+
+### Phase 3 — Portfolio Applications
+- Inventory management
+- Financial management API
+- Automated testing
+- Technical documentation
+
+### Phase 4 — Advanced Engineering
+- Real estate CRM
+- Application security
+- Docker
+- CI/CD
+- Deployment
+
+### Phase 5 — Professional Launch
+- Portfolio website
+- GitHub documentation
+- CV and LinkedIn
+- Interview preparation
+- Portfolio publication
+
 ## Engineering Practices
 
 - Software requirements documentation
