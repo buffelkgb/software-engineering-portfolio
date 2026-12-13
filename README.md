@@ -29,13 +29,13 @@ backend engineering, databases and full-stack development.
 
 ## Portfolio Projects
 
-| Project | Description | Status |
+| Project | Description | Repository |
 |---|---|---|
-| C# Fundamentals | C# programming and practical exercises | In development |
-| Inventory Management | Inventory management application | Planned |
-| Financial Management API | Financial transaction API | Planned |
-| EstateFlow CRM | Real estate CRM application | Planned |
-| Portfolio Website | Professional developer website | Planned |
+| C# Fundamentals | C# programming and practical exercises | [View repository](https://github.com/buffelkgb/software-engineering-portfolio) |
+| Inventory Management | Inventory management application | Coming soon |
+| Financial Management API | Financial transaction API | Coming soon |
+| EstateFlow CRM | Real estate CRM application | Coming soon |
+| Portfolio Website | Professional developer website | Coming soon |
 
 ## Engineering Practices
 
