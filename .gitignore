@@ -1,0 +1,39 @@
+@'
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Visual Studio Code
+.vscode/
+
+# .NET build output
+bin/
+obj/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Test output
+TestResults/
+
+# Temporary files
+*.tmp
+*.bak
+'@ | Set-Content -Path ".\.gitignore" -Encoding utf8
